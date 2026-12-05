@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Demo video overlays</title>
+<!-- Rendered to PNG by compose.js. Text comes from content/script.<lang>.json via window.render(). -->
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-weight:700;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-weight:600;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+:root{
+  --bg:#F8FAFC; --ink:#0F172A; --muted:#475569; --accent:#1f6fb2; --rule:#E2E8F0;
+  --plate:rgba(15,23,42,.9);
+}
+*{box-sizing:border-box;margin:0}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{font-family:"Inter",sans-serif;color:var(--ink);background:transparent}
+.card{position:absolute;inset:0;background:var(--bg);padding:0 160px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font:600 30px/1.2 "Inter";color:var(--accent);display:flex;align-items:center;gap:20px;margin-bottom:40px}
+.kicker::before{content:"";width:56px;height:4px;background:var(--accent)}
+.problem{font:400 46px/1.35 "Inter";color:var(--muted);max-width:1300px}
+.headline{font:700 92px/1.06 "Bricolage Grotesque";letter-spacing:-.015em;max-width:1450px}
+.sub{font:400 44px/1.35 "Inter";color:var(--muted);margin-top:28px;max-width:1300px}
+.problem + .headline{margin-top:72px;padding-top:64px;border-top:2px solid var(--rule)}
+.link{font:600 52px/1.2 "Inter";color:var(--accent);margin-top:56px}
+.path{font:400 36px/1.3 "Inter";color:var(--muted);margin-top:12px}
+.problem,.headline,.sub{text-wrap:balance}
+.hidden{visibility:hidden}
+.cap{position:absolute;left:48px;max-width:1000px;background:var(--plate);color:#fff;border-radius:8px;
+  padding:16px 28px 18px;font:500 42px/1.3 "Inter";white-space:pre-line}
+.cap.bottom{bottom:46px}
+.cap.top{top:40px}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+window.render = (kind, data, opts = {}) => {
+  const root = document.getElementById('root');
+  document.documentElement.lang = opts.lang || 'id';
+  if (kind === 'caption') {
+    root.innerHTML = `<div class="cap ${opts.pos || 'bottom'}">${esc(data)}</div>`;
+  } else if (kind === 'intro') {
+    root.innerHTML = `<section class="card"><div class="kicker">${esc(data.kicker)}</div>
+      <p class="problem">${esc(data.problem)}</p>
+      <h1 class="headline ${opts.state === 'a' ? 'hidden' : ''}">${esc(data.headline)}</h1>
+      <p class="sub ${opts.state === 'a' ? 'hidden' : ''}">${esc(data.sub)}</p></section>`;
+  } else if (kind === 'outro1') {
+    root.innerHTML = `<section class="card"><div class="kicker">${esc(data.kicker)}</div>
+      <h1 class="headline">${esc(data.headline)}</h1><p class="sub">${esc(data.body)}</p></section>`;
+  } else if (kind === 'outro2') {
+    root.innerHTML = `<section class="card"><div class="kicker">${esc(data.kicker)}</div>
+      <h1 class="headline">${esc(data.headline)}</h1>
+      <p class="link">${esc(data.link)}</p><p class="path">${esc(data.path)}</p></section>`;
+  }
+  const faces = ['700 20px "Bricolage Grotesque"', '600 20px "Bricolage Grotesque"', '400 20px Inter', '500 20px Inter', '600 20px Inter'];
+  return Promise.all(faces.map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family + ' ' + f.weight));
+};
+</script>
+</body>
+</html>

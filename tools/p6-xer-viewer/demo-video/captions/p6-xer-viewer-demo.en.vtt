@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:04.391
+P6 schedules often arrive as .xer files.
+Not every reviewer has P6.
+
+00:00:04.691 --> 00:00:08.471
+Open a P6 schedule (.xer) in your browser.
+No P6, no upload.
+
+00:00:08.774 --> 00:00:14.654
+Open the HTML file in a browser.
+To try it, click Load sample schedule.
+
+00:00:14.804 --> 00:00:20.931
+Fictional sample KRN-OFB: 51 activities,
+77 relationships. Expand All shows WBS.
+
+00:00:21.081 --> 00:00:24.894
+Press / and type to search
+activities or WBS names.
+
+00:00:25.044 --> 00:00:27.654
+Esc clears the search.
+
+00:00:27.804 --> 00:00:33.669
+Critical only: 19 of 51 activities,
+by the P6 critical rule in the file.
+
+00:00:33.819 --> 00:00:38.961
+Click an activity: dates, duration
+and float appear in Details.
+
+00:00:39.111 --> 00:00:44.965
+Below them: predecessors and successors,
+with relationship type and lag.
+
+00:00:45.115 --> 00:00:52.115
+Track Forward adds successors.
+Track Backward adds predecessors.
+
+00:00:54.243 --> 00:01:01.098
+Zoom sets the timeline scale.
+Data date jumps back to the status date.
+
+00:01:01.248 --> 00:01:06.992
+Legend: red is critical, orange is
+float under 14 days, green the rest.
+
+00:01:07.142 --> 00:01:13.402
+Export to HTML (all or filtered)
+or to Excel to share.
+
+00:01:13.952 --> 00:01:16.143
+Your .xer file
+is never uploaded.
+
+00:01:16.243 --> 00:01:20.669
+Dates and float are read from the file;
+the viewer does not reschedule.
+
+00:01:20.769 --> 00:01:25.137
+Download P6 XER Viewer.html from
+github.com/indrapandu/project-toolkit
+
+00:01:25.237 --> 00:01:28.252
+Open it in a browser
+and import your .xer file.

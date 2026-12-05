@@ -1,0 +1,6 @@
+id,file,type,source/URL,licence,attribution,used in,added
+A01,../P6 XER Viewer.html,screen recording subject,this repository,repository owner,Indra Pandu Prasetyo,S03-S10,2026-12-05
+A02,../samples/KRN-OFB_Project_Schedule.xer (embedded sample),fictional schedule data,this repository,repository owner,Indra Pandu Prasetyo,S04-S10,2026-12-05
+A03,fonts/bricolage-grotesque-latin-600-normal.woff2; fonts/bricolage-grotesque-latin-700-normal.woff2,font,npm @fontsource/bricolage-grotesque 5.3.0 (https://github.com/ateliertriay/bricolage),SIL OFL 1.1 (fonts/OFL-bricolage-grotesque.txt),The Bricolage Grotesque Project Authors,card headlines,2026-12-05
+A04,fonts/inter-latin-400-normal.woff2; fonts/inter-latin-500-normal.woff2; fonts/inter-latin-600-normal.woff2,font,npm @fontsource/inter 5.3.0 (https://github.com/rsms/inter),SIL OFL 1.1 (fonts/OFL-inter.txt),The Inter Project Authors,card body and captions,2026-12-05
+A05,cursor and click ring (record.js),drawn in code,this folder,repository owner,,S03-S10,2026-12-05

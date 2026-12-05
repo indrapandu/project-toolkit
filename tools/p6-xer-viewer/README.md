@@ -6,6 +6,8 @@ Explore a Primavera P6 XER schedule in your browser: WBS, activity table, relati
 
 *Select an activity to inspect its dates, duration, float, predecessors, and successors alongside the Gantt chart.*
 
+**Demo video (89 s, Bahasa Indonesia captions):** [media/p6-xer-viewer-demo.mp4](media/p6-xer-viewer-demo.mp4). Captions in Indonesian and English and the recording scripts are in [demo-video/](demo-video/).
+
 ## Quick start
 
 1. Download [P6 XER Viewer.html](P6%20XER%20Viewer.html) using GitHub's **Download raw file** button, or extract the repository ZIP.
@@ -45,7 +47,8 @@ Exported HTML includes schedule data and can be reopened without the original XE
 p6-xer-viewer/
 ├── P6 XER Viewer.html   the viewer: one self-contained file
 ├── samples/             example XER files
-├── media/               preview image and cover slide
+├── media/               preview image, cover slide and demo video
+├── demo-video/          scripts, storyboard and captions for the demo video
 └── tests/               optional Playwright regression and load-test scripts
 ```
 

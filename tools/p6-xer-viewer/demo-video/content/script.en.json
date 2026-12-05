@@ -1,0 +1,47 @@
+{
+  "lang": "en",
+  "cards": {
+    "intro": {
+      "kicker": "P6 XER Viewer",
+      "problem": "P6 schedules often arrive as .xer files. Not every reviewer has P6 to open them.",
+      "headline": "Open a P6 schedule (.xer) right in your browser.",
+      "sub": "No P6, no upload. One HTML file.",
+      "srt": [
+        "P6 schedules often arrive as .xer files.\nNot every reviewer has P6.",
+        "Open a P6 schedule (.xer) in your browser.\nNo P6, no upload."
+      ]
+    },
+    "outro1": {
+      "kicker": "Privacy",
+      "headline": "Your .xer file is never uploaded.",
+      "body": "Dates and float are read from the file; the viewer does not reschedule.",
+      "srt": [
+        "Your .xer file\nis never uploaded.",
+        "Dates and float are read from the file;\nthe viewer does not reschedule."
+      ]
+    },
+    "outro2": {
+      "kicker": "Try it",
+      "headline": "Download P6 XER Viewer.html, open it in a browser and import your .xer file.",
+      "link": "github.com/indrapandu/project-toolkit",
+      "path": "folder tools/p6-xer-viewer",
+      "srt": [
+        "Download P6 XER Viewer.html from\ngithub.com/indrapandu/project-toolkit",
+        "Open it in a browser\nand import your .xer file."
+      ]
+    }
+  },
+  "cues": {
+    "c01": "Open the HTML file in a browser.\nTo try it, click Load sample schedule.",
+    "c02": "Fictional sample KRN-OFB: 51 activities,\n77 relationships. Expand All shows WBS.",
+    "c04": "Press / and type to search\nactivities or WBS names.",
+    "c05": "Esc clears the search.",
+    "c06": "Critical only: 19 of 51 activities,\nby the P6 critical rule in the file.",
+    "c07": "Click an activity: dates, duration\nand float appear in Details.",
+    "c08": "Below them: predecessors and successors,\nwith relationship type and lag.",
+    "c09": "Track Forward adds successors.\nTrack Backward adds predecessors.",
+    "c11": "Zoom sets the timeline scale.\nData date jumps back to the status date.",
+    "c12": "Legend: red is critical, orange is\nfloat under 14 days, green the rest.",
+    "c13": "Export to HTML (all or filtered)\nor to Excel to share."
+  }
+}

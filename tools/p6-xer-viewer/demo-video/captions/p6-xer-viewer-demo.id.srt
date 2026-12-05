@@ -1,0 +1,83 @@
+1
+00:00:00,200 --> 00:00:04,509
+Jadwal P6 sering dikirim sebagai .xer.
+Tidak semua reviewer punya P6.
+
+2
+00:00:04,809 --> 00:00:08,941
+Buka jadwal P6 (.xer) langsung di browser.
+Tanpa P6, tanpa upload.
+
+3
+00:00:09,244 --> 00:00:15,124
+Buka file HTML-nya di browser.
+Untuk mencoba, klik Load sample schedule.
+
+4
+00:00:15,274 --> 00:00:21,401
+Contoh KRN-OFB (fiktif): 51 aktivitas,
+77 relasi. Expand All membuka semua WBS.
+
+5
+00:00:21,551 --> 00:00:25,364
+Tekan / lalu ketik untuk mencari
+aktivitas atau nama WBS.
+
+6
+00:00:25,514 --> 00:00:28,124
+Esc menghapus pencarian.
+
+7
+00:00:28,274 --> 00:00:34,139
+Critical only: 19 dari 51 aktivitas,
+menurut aturan kritis P6 di file.
+
+8
+00:00:34,289 --> 00:00:39,431
+Klik aktivitas: tanggal, durasi, float
+tampil di panel Details.
+
+9
+00:00:39,581 --> 00:00:45,435
+Di bawahnya: predecessor dan successor,
+lengkap dengan jenis relasi dan lag.
+
+10
+00:00:45,585 --> 00:00:52,585
+Track Forward menambah successor.
+Track Backward menambah predecessor.
+
+11
+00:00:54,713 --> 00:01:01,568
+Zoom mengatur skala timeline.
+Data date kembali ke tanggal status.
+
+12
+00:01:01,718 --> 00:01:07,462
+Legenda: merah kritis,
+oranye float < 14 hari, hijau lainnya.
+
+13
+00:01:07,612 --> 00:01:13,872
+Export ke HTML (semua atau hasil filter)
+atau ke Excel untuk dibagikan.
+
+14
+00:01:14,422 --> 00:01:17,143
+File .xer Anda tidak diunggah
+ke mana pun.
+
+15
+00:01:17,243 --> 00:01:21,787
+Tanggal dan float dibaca dari file;
+viewer tidak menghitung ulang jadwal.
+
+16
+00:01:21,887 --> 00:01:26,078
+Unduh P6 XER Viewer.html dari
+github.com/indrapandu/project-toolkit
+
+17
+00:01:26,178 --> 00:01:28,957
+Buka di browser,
+lalu impor file .xer Anda.

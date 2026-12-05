@@ -1,0 +1,47 @@
+{
+  "lang": "id",
+  "cards": {
+    "intro": {
+      "kicker": "P6 XER Viewer",
+      "problem": "Jadwal P6 sering dikirim sebagai file .xer. Tidak semua reviewer punya P6 untuk membukanya.",
+      "headline": "Buka jadwal P6 (.xer) langsung di browser.",
+      "sub": "Tanpa P6, tanpa upload. Cukup satu file HTML.",
+      "srt": [
+        "Jadwal P6 sering dikirim sebagai .xer.\nTidak semua reviewer punya P6.",
+        "Buka jadwal P6 (.xer) langsung di browser.\nTanpa P6, tanpa upload."
+      ]
+    },
+    "outro1": {
+      "kicker": "Privasi",
+      "headline": "File .xer Anda tidak diunggah ke mana pun.",
+      "body": "Tanggal dan float dibaca dari file; viewer tidak menghitung ulang jadwal.",
+      "srt": [
+        "File .xer Anda tidak diunggah\nke mana pun.",
+        "Tanggal dan float dibaca dari file;\nviewer tidak menghitung ulang jadwal."
+      ]
+    },
+    "outro2": {
+      "kicker": "Coba sekarang",
+      "headline": "Unduh P6 XER Viewer.html, buka di browser, lalu impor file .xer Anda.",
+      "link": "github.com/indrapandu/project-toolkit",
+      "path": "folder tools/p6-xer-viewer",
+      "srt": [
+        "Unduh P6 XER Viewer.html dari\ngithub.com/indrapandu/project-toolkit",
+        "Buka di browser,\nlalu impor file .xer Anda."
+      ]
+    }
+  },
+  "cues": {
+    "c01": "Buka file HTML-nya di browser.\nUntuk mencoba, klik Load sample schedule.",
+    "c02": "Contoh KRN-OFB (fiktif): 51 aktivitas,\n77 relasi. Expand All membuka semua WBS.",
+    "c04": "Tekan / lalu ketik untuk mencari\naktivitas atau nama WBS.",
+    "c05": "Esc menghapus pencarian.",
+    "c06": "Critical only: 19 dari 51 aktivitas,\nmenurut aturan kritis P6 di file.",
+    "c07": "Klik aktivitas: tanggal, durasi, float\ntampil di panel Details.",
+    "c08": "Di bawahnya: predecessor dan successor,\nlengkap dengan jenis relasi dan lag.",
+    "c09": "Track Forward menambah successor.\nTrack Backward menambah predecessor.",
+    "c11": "Zoom mengatur skala timeline.\nData date kembali ke tanggal status.",
+    "c12": "Legenda: merah kritis,\noranye float < 14 hari, hijau lainnya.",
+    "c13": "Export ke HTML (semua atau hasil filter)\natau ke Excel untuk dibagikan."
+  }
+}
