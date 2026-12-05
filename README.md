@@ -14,6 +14,8 @@ Practical templates, tools, examples, and guides for everyday project work.
 |---|---|
 | [P6 XER Viewer Gantt Chart](tools/p6-xer-viewer/) | Open and share Primavera P6 XER file schedule in your browser. |
 
+Planned: templates, guides, and worked examples. See [CLAUDE.md](CLAUDE.md) for repo structure and conventions.
+
 Use these resources as a starting point and adapt them to your needs.
 
 ## Download
