@@ -1,0 +1,20 @@
+{
+  "lang": "en",
+  "duration": 15.0,
+  "file": "samples/KRN-OFB_Project_Schedule.xer",
+  "steps": [
+    { "id": "s1", "n": 1, "start": 0.0,  "end": 2.6,  "text": "Import your .xer file" },
+    { "id": "s2", "n": 2, "start": 2.6,  "end": 4.6,  "text": "Expand the WBS" },
+    { "id": "s3", "n": 3, "start": 4.6,  "end": 7.4,  "text": "Search with /" },
+    { "id": "s4", "n": 4, "start": 7.4,  "end": 9.6,  "text": "Filter critical activities" },
+    { "id": "s5", "n": 5, "start": 9.6,  "end": 12.2, "text": "Click an activity for its links" },
+    { "id": "s6", "n": 6, "start": 12.2, "end": 15.0, "text": "Export to HTML or Excel" }
+  ],
+  "expected": {
+    "afterImport": "51 / 51",
+    "afterSearch": "5 / 51",
+    "afterCritical": "19 / 51",
+    "selectedActivity": "C3120",
+    "exportToast": "HTML exported"
+  }
+}
