@@ -12,14 +12,16 @@ Explore a Primavera P6 XER schedule in your browser: WBS, activity table, relati
 2. Open the downloaded HTML in a desktop browser.
 3. Click **Import XER** and select your `.xer` file, or drag it into the viewer.
 
-Try [sample.xer](sample.xer) first. It contains 24 fictional activities across engineering, procurement, construction, and commissioning. Its dates and float are illustrative; it is a viewer demonstration, not a validated P6 import template.
+No file handy? Click **Load sample schedule** on the start screen, or try [sample.xer](sample.xer). The sample contains 24 fictional activities across engineering, procurement, construction, and commissioning. Its dates and float are illustrative; it is a viewer demonstration, not a validated P6 import template.
 
 ## Review and share
 
-- Expand the WBS, search activities or WBS names, and filter by total float.
+- Expand the WBS, search activities or WBS names (press `/` or `Ctrl+F`, `Esc` clears), and filter by status, total float, or **Critical only** (the imported P6 critical rule).
+- **Data date** (status bar) jumps the Gantt to the project data date; a legend explains bar colours.
 - Select an activity to inspect dates, duration, float, predecessors, and successors.
 - Use **Track Backward / Forward** to add linked activities around your selection.
-- Zoom the timeline and resize the table/Gantt divider to reveal more columns.
+- Zoom the timeline and resize the table/Gantt divider to reveal more columns. The table opens wide enough to show every column until you move the divider.
+- **Settings → WBS row colours** switches between a soft tint (default) and the classic P6 palette. Excel exports keep the P6 palette.
 - **M1 Origin** changes the month-number origin; it is not a baseline comparison.
 
 | Export | What it contains |
@@ -40,7 +42,7 @@ The configured import limit is 128 MiB, or 8 MiB without local Web Worker suppor
 
 ## Verification
 
-Tested in Chrome/ Edge on Windows using the supplied sample: import, WBS controls, search, float filtering, activity details, link tracking, zoom, resizing, invalid-file handling, HTML download/reopening, and Excel download. No application JavaScript errors or HTTP/HTTPS requests occurred in the tested local viewer workflows. Excel ZIP/XML structure and exported values were checked.
+Tested in Chromium (Playwright) with the supplied sample, including the status, critical, data-date, shortcut, and WBS colour features, plus a 25,000-activity synthetic file (about 1.2 s import, no errors). Earlier manual checks in Chrome/ Edge on Windows covered: import, WBS controls, search, float filtering, activity details, link tracking, zoom, resizing, invalid-file handling, HTML download/reopening, and Excel download. No application JavaScript errors or HTTP/HTTPS requests occurred in the tested local viewer workflows. Excel ZIP/XML structure and exported values were checked.
 
 Other browsers and large-file capacity remain untested.
 

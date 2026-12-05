@@ -229,7 +229,7 @@ button,select,input{font:inherit;color:inherit}
 #stProject{flex:0 1 auto;min-width:28px}#stDataDate,#stCounts{flex:0 0 auto}
 #statusbar b{color:#33506e}
 #zoomControls{display:flex;align-items:center;gap:5px;flex:0 0 auto}
-#zoomControls .tbtn{min-height:22px;height:22px;width:25px;padding:0;border-color:transparent;background:transparent;font-size:18px}
+#zoomControls .tbtn:not(#btnDataDate){min-height:22px;height:22px;width:25px;padding:0;border-color:transparent;background:transparent;font-size:18px}
 #zoomControls .tbtn:hover:not(:disabled){background:#dde7f1;border-color:#bacbdd}
 #zoomRange{width:100px;min-width:35px;margin:0;accent-color:#1f6fb2;cursor:pointer}
 #zoomLabel{min-width:38px;text-align:right;font-variant-numeric:tabular-nums}
@@ -300,6 +300,73 @@ button,select,input{font:inherit;color:inherit}
 .gbar.unknown,.gms.unknown{background:#8a96a5;border-color:#66717e}
 .row-focus{box-shadow:inset 0 0 0 2px #1f6fb2}
 .invalid-dates .cell{background-color:#fff4e5}
+
+/* ===== Design layer v2: calmer chrome, clearer hierarchy (accent #1f6fb2 kept from the original viewer) ===== */
+:root{
+  --ink:#0f172a;--muted:#475569;--panel:#f8fafc;--line:#e2e8f0;--line2:#cbd5e1;--accent:#1f6fb2;--accent-d:#17548a;
+  --grid:#e2e8f0;--grid2:#cbd5e1;--sel:#fff3bf;--selbd:#d19a00;
+}
+body{color:var(--ink);font-size:12.5px}
+#toolbar{height:46px;padding:7px 10px;background:#fff;border-bottom:1px solid var(--line2);box-shadow:0 1px 0 rgba(15,23,42,.04)}
+.tool-group{border-left:1px solid var(--line);padding-left:8px}
+.tbtn{min-height:30px;border-radius:6px;border:1px solid var(--line2);background:#fff;color:#1e293b;padding:4px 9px;font-weight:500;
+  transition:background-color .12s,border-color .12s,box-shadow .12s}
+.tbtn:hover:not(:disabled){background:#f1f5f9;border-color:#94a3b8}
+.tbtn:active:not(:disabled){background:#e2e8f0}
+.tbtn.on,.tbtn.on:hover{background:var(--accent);border-color:var(--accent-d);color:#fff}
+.tbtn.big{min-height:36px;padding:7px 16px;font-size:13px;background:var(--accent);border-color:var(--accent-d);color:#fff;font-weight:600}
+.tbtn.big:hover:not(:disabled){background:var(--accent-d)}
+#btnImport{background:var(--accent);border-color:var(--accent-d);font-weight:600}
+#btnImport:hover:not(:disabled){background:var(--accent-d);border-color:var(--accent-d)}
+.tlabel{color:var(--muted);font-weight:500}
+#toolbar input,#toolbar select,#toolbarMoreMenu input,#toolbarMoreMenu select{height:30px;border-radius:6px;border:1px solid var(--line2)}
+#toolbar input:hover,#toolbar select:hover{border-color:#94a3b8}
+#fName{background:#f8fafc}
+#fName:focus{background:#fff}
+#btnCritical{border-color:var(--line2)}
+#btnCritical[aria-pressed="true"]{background:#b91c1c;border-color:#7f1d1d;color:#fff}
+#viewContext{background:#f1f5f9;color:#334155;border-bottom:1px solid var(--line)}
+#viewContext.attention{background:#fff7e0;color:#6b4b00}
+.hcell,#tableHeadWrap,#tlHeadWrap,.htitle{background:#f1f5f9}
+.hcell{color:#334155;font-weight:600;letter-spacing:.01em}
+.htitle{color:#0f172a;font-size:13px}
+#tlYears .tl-cell{background:#e2e8f0;color:#0f172a}
+#tlMonths .tl-cell{background:#f8fafc;color:#334155}
+#tlOrd .tl-cell{background:#eef2f7;color:#1f5a8f}
+#tableCanvas .row.trow:hover{background-color:#f1f7fd}
+#barLayer .row.alt{background-color:#fafcfe}
+#tableCanvas .row.grow{border-bottom-color:rgba(15,23,42,.08)}
+.row.sel{outline-color:var(--selbd)}
+.wbsband{letter-spacing:.005em}
+.toggle{border-radius:3px}
+.gbar{height:12px;border-radius:2px}
+.tf-neg{color:#b91c1c}.tf-low{color:#b45309}
+#splitter{flex-basis:7px;background:#e2e8f0;border-color:#cbd5e1}
+#splitter:hover,#splitter.drag{background:#7aa7d8}
+#detailsPane{border-left:1px solid var(--line2);background:#fff;box-shadow:-6px 0 18px rgba(15,23,42,.05)}
+#dpHead{background:#f1f5f9;color:#0f172a;border-bottom:1px solid var(--line2);font-size:13px}
+#dpClose{border:1px solid var(--line2);color:#334155;background:#fff;border-radius:6px;min-width:26px;min-height:24px}
+#dpClose:hover{background:#e2e8f0}
+.dsec{color:#1e3a56;border-bottom-color:var(--line)}
+.rcard{border-radius:6px;border-color:var(--line2);transition:background-color .12s,border-color .12s}
+.rtag{background:#334155;border-radius:3px}
+#statusbar{background:#f8fafc;border-top:1px solid var(--line2);padding:4px 10px}
+#legend{display:flex;align-items:center;gap:12px;flex:0 1 auto;color:#475569;font-size:11px;white-space:nowrap;overflow:hidden;margin-left:auto;padding-right:10px}
+#legend .lg{display:inline-flex;align-items:center;gap:5px}
+.lgbar{display:inline-block;width:16px;height:8px;border-radius:2px;background:#2e9e46;border:1px solid rgba(0,0,0,.3)}
+.lgbar.crit{background:#d32f2f}.lgbar.near{background:#ef8c1a}.lgbar.unknown{background:#8a96a5}
+.lgms{display:inline-block;width:8px;height:8px;background:#000;transform:rotate(45deg)}
+.lgdd{display:inline-block;width:0;height:11px;border-left:2px dashed #c1272d}
+@media (max-width:1280px){#legend{display:none}}
+#welcome h2{font-size:22px;color:#17548a}
+#welcome .wbox{max-width:600px;line-height:1.55}
+.wactions{margin:18px 0 8px}
+.whint{color:#64748b;font-size:11.5px}
+kbd{display:inline-block;min-width:18px;padding:0 5px;margin:0 1px;border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;background:#f8fafc;font:11px Consolas,monospace;color:#334155}
+.pop,.viewer-panel{border-color:var(--line2)}
+.panel-head{background:#f1f5f9}
+#btnDataDate{min-height:24px;height:24px;padding:0 9px;font-size:11.5px;margin-right:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}}
 </style>
 </head>
 <body>
@@ -314,6 +381,11 @@ button,select,input{font:inherit;color:inherit}
         <input type="text" id="fName" placeholder="Search activity or WBS…" aria-label="Search activity ID, name or WBS" autocomplete="off">
       </div>
       <div class="tool-item" data-overflow><button class="tbtn" id="btnExportLayout" aria-controls="exportLayoutMenu" aria-expanded="false" title="Choose an export format">Export Layout ▾</button></div>
+      <div class="tool-item tool-group" data-overflow role="group" aria-label="Status and criticality filter">
+        <label class="tlabel" for="fStatus">Status</label>
+        <select id="fStatus" aria-label="Activity status"><option value="">All</option><option value="TK_NotStart">Not started</option><option value="TK_Active">In progress</option><option value="TK_Complete">Completed</option></select>
+        <button class="tbtn" id="btnCritical" type="button" aria-pressed="false" title="Show only activities flagged critical by the imported P6 rule">Critical only</button>
+      </div>
       <div class="tool-item tool-group" data-overflow role="group" aria-label="Total float filter">
         <label class="tlabel" for="fFloatOp">Float</label>
         <select id="fFloatOp" aria-label="Total float comparison"><option value="">Any</option><option value="&lt;">&lt;</option><option value="=">=</option><option value="&gt;">&gt;</option></select>
@@ -376,6 +448,8 @@ button,select,input{font:inherit;color:inherit}
       <h2>XER File Viewer</h2>
       <p>Click <b>Import XER</b> (or drop a <b>.xer</b> file anywhere on this window) to parse a schedule locally in your browser.</p>
       <p>Use <b>Diagnostics</b> to inspect import assumptions or choose a legacy text encoding. <b>Settings</b> controls day conversion and the visible timeline range.</p>
+      <p class="wactions"><button class="tbtn big" id="btnSample" type="button">Load sample schedule</button></p>
+      <p class="whint">Shortcuts: <kbd>/</kbd> search &middot; <kbd>&uarr;</kbd><kbd>&darr;</kbd> move through rows &middot; <kbd>Enter</kbd> select &middot; <kbd>Esc</kbd> clear</p>
       <p>Nothing is uploaded &mdash; parsing, rendering and export all run offline on this page.</p>
     </div></div>
   </div>
@@ -386,7 +460,16 @@ button,select,input{font:inherit;color:inherit}
       <span id="stDataDate"><b>Data Date:</b> —</span>
       <span id="stCounts"><b>Activities:</b> 0</span>
     </div>
+    <div id="legend" aria-label="Gantt legend">
+      <span class="lg"><i class="lgbar crit"></i>Critical</span>
+      <span class="lg"><i class="lgbar near"></i>Float &lt; 14d</span>
+      <span class="lg"><i class="lgbar"></i>Other</span>
+      <span class="lg"><i class="lgbar unknown"></i>Unknown</span>
+      <span class="lg"><i class="lgms"></i>Milestone</span>
+      <span class="lg"><i class="lgdd"></i>Data date</span>
+    </div>
     <div id="zoomControls" role="group" aria-label="Timeline zoom">
+      <button class="tbtn" id="btnDataDate" disabled title="Scroll the Gantt to the project data date">Data date</button>
       <span id="zoomLabel" title="Timeline zoom (100% = default scale)">100%</span>
       <button class="tbtn" id="btnZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
       <input id="zoomRange" type="range" min="0" max="12" step="1" value="5" aria-label="Timeline zoom level">
@@ -397,6 +480,78 @@ button,select,input{font:inherit;color:inherit}
 </div>
 
 <script id="xerData" type="application/json">null</script>
+<script id="sampleXer" type="text/plain">ERMHDR	23.12	2026-03-02	Project Toolkit	Synthetic viewer demonstration	DEMO	USD
+%T	CALENDAR
+%F	clndr_id	clndr_name	day_hr_cnt	week_hr_cnt	default_flag
+%R	10	Demo 8 hours/day, 5 days/week	8	40	Y
+%T	PROJECT
+%F	proj_id	proj_short_name	last_recalc_date	plan_start_date	plan_end_date	clndr_id	critical_path_type	critical_drtn_hr_cnt
+%R	100	DEMO	2026-03-02 08:00	2026-01-05 08:00	2026-07-03 17:00	10	CT_TotFloat	0
+%T	PROJWBS
+%F	wbs_id	proj_id	parent_wbs_id	wbs_short_name	wbs_name	seq_num	proj_node_flag
+%R	200	100		DEMO	Fictional Process Unit — Demonstration	1	Y
+%R	201	100	200	ENG	Engineering	1	N
+%R	202	100	200	PROC	Procurement	2	N
+%R	203	100	200	CIVIL	Civil works	3	N
+%R	204	100	200	MECH	Mechanical and E&I	4	N
+%R	205	100	200	COMM	Commissioning	5	N
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	task_code	task_name	task_type	status_code	target_drtn_hr_cnt	remain_drtn_hr_cnt	total_float_hr_cnt	free_float_hr_cnt	act_start_date	act_end_date	restart_date	reend_date	early_start_date	early_end_date	target_start_date	target_end_date	driving_path_flag
+%R	1001	100	201	10	E100	Project kick-off	TT_Mile	TK_Complete	0	0	0	0	2026-01-05 08:00	2026-01-05 08:00			2026-01-05 08:00	2026-01-05 08:00	2026-01-05 08:00	2026-01-05 08:00	Y
+%R	1002	100	201	10	E110	Approve design basis	TT_Task	TK_Complete	80	0	0	0	2026-01-05 08:00	2026-01-16 17:00			2026-01-05 08:00	2026-01-16 17:00	2026-01-05 08:00	2026-01-16 17:00	Y
+%R	1003	100	201	10	E120	Complete equipment specifications	TT_Task	TK_Complete	120	0	0	0	2026-01-19 08:00	2026-02-06 17:00			2026-01-19 08:00	2026-02-06 17:00	2026-01-19 08:00	2026-02-06 17:00	Y
+%R	1004	100	201	10	E130	Complete foundation design	TT_Task	TK_Complete	160	0	160	0	2026-01-19 08:00	2026-02-13 17:00			2026-01-19 08:00	2026-02-13 17:00	2026-01-19 08:00	2026-02-13 17:00	N
+%R	1005	100	201	10	E140	Issue construction drawings	TT_Task	TK_Active	160	40	80	0	2026-02-09 08:00		2026-03-02 08:00	2026-03-06 17:00	2026-02-09 08:00	2026-03-06 17:00	2026-02-09 08:00	2026-03-06 17:00	N
+%R	1006	100	202	10	P100	Award equipment purchase order	TT_Task	TK_Complete	40	0	0	0	2026-02-09 08:00	2026-02-13 17:00			2026-02-09 08:00	2026-02-13 17:00	2026-02-09 08:00	2026-02-13 17:00	Y
+%R	1007	100	202	10	P110	Manufacture process equipment	TT_Task	TK_Active	400	320	0	0	2026-02-16 08:00		2026-03-02 08:00	2026-04-24 17:00	2026-02-16 08:00	2026-04-24 17:00	2026-02-16 08:00	2026-04-24 17:00	Y
+%R	1008	100	202	10	P120	Review vendor documents	TT_Task	TK_Active	160	80	160	0	2026-02-16 08:00		2026-03-02 08:00	2026-03-13 17:00	2026-02-16 08:00	2026-03-13 17:00	2026-02-16 08:00	2026-03-13 17:00	N
+%R	1009	100	202	10	P130	Factory acceptance test	TT_Task	TK_NotStart	40	40	0	0			2026-04-27 08:00	2026-05-01 17:00	2026-04-27 08:00	2026-05-01 17:00	2026-04-27 08:00	2026-05-01 17:00	Y
+%R	1010	100	202	10	P140	Deliver equipment to site	TT_Task	TK_NotStart	40	40	0	0			2026-05-04 08:00	2026-05-08 17:00	2026-05-04 08:00	2026-05-08 17:00	2026-05-04 08:00	2026-05-08 17:00	Y
+%R	1011	100	203	10	C100	Mobilize site team	TT_Task	TK_NotStart	40	40	120	0			2026-03-09 08:00	2026-03-13 17:00	2026-03-09 08:00	2026-03-13 17:00	2026-03-09 08:00	2026-03-13 17:00	N
+%R	1012	100	203	10	C110	Excavate foundations	TT_Task	TK_NotStart	80	80	120	0			2026-03-16 08:00	2026-03-27 17:00	2026-03-16 08:00	2026-03-27 17:00	2026-03-16 08:00	2026-03-27 17:00	N
+%R	1013	100	203	10	C120	Construct concrete foundations	TT_Task	TK_NotStart	120	120	120	0			2026-03-30 08:00	2026-04-17 17:00	2026-03-30 08:00	2026-04-17 17:00	2026-03-30 08:00	2026-04-17 17:00	N
+%R	1014	100	203	10	C130	Foundations ready for equipment	TT_FinMile	TK_NotStart	0	0	120	0			2026-04-17 17:00	2026-04-17 17:00	2026-04-17 17:00	2026-04-17 17:00	2026-04-17 17:00	2026-04-17 17:00	N
+%R	1015	100	204	10	M100	Install process equipment	TT_Task	TK_NotStart	80	80	0	0			2026-05-11 08:00	2026-05-22 17:00	2026-05-11 08:00	2026-05-22 17:00	2026-05-11 08:00	2026-05-22 17:00	Y
+%R	1016	100	204	10	M110	Install process piping	TT_Task	TK_NotStart	80	80	0	0			2026-05-25 08:00	2026-06-05 17:00	2026-05-25 08:00	2026-06-05 17:00	2026-05-25 08:00	2026-06-05 17:00	Y
+%R	1017	100	204	10	M120	Install electrical and instruments	TT_Task	TK_NotStart	120	120	0	0			2026-05-25 08:00	2026-06-12 17:00	2026-05-25 08:00	2026-06-12 17:00	2026-05-25 08:00	2026-06-12 17:00	Y
+%R	1018	100	204	10	M130	Pressure test piping	TT_Task	TK_NotStart	40	40	0	0			2026-06-08 08:00	2026-06-12 17:00	2026-06-08 08:00	2026-06-12 17:00	2026-06-08 08:00	2026-06-12 17:00	Y
+%R	1019	100	204	10	M140	Mechanical completion	TT_FinMile	TK_NotStart	0	0	0	0			2026-06-12 17:00	2026-06-12 17:00	2026-06-12 17:00	2026-06-12 17:00	2026-06-12 17:00	2026-06-12 17:00	Y
+%R	1020	100	205	10	Q100	System walkdown	TT_Task	TK_NotStart	40	40	0	0			2026-06-15 08:00	2026-06-19 17:00	2026-06-15 08:00	2026-06-19 17:00	2026-06-15 08:00	2026-06-19 17:00	Y
+%R	1021	100	205	10	Q110	Pre-commission systems	TT_Task	TK_NotStart	40	40	0	0			2026-06-22 08:00	2026-06-26 17:00	2026-06-22 08:00	2026-06-26 17:00	2026-06-22 08:00	2026-06-26 17:00	Y
+%R	1022	100	205	10	Q120	Functional testing	TT_Task	TK_NotStart	32	32	0	0			2026-06-29 08:00	2026-07-02 17:00	2026-06-29 08:00	2026-07-02 17:00	2026-06-29 08:00	2026-07-02 17:00	Y
+%R	1023	100	205	10	Q130	Start-up readiness review	TT_Task	TK_NotStart	8	8	0	0			2026-07-03 08:00	2026-07-03 17:00	2026-07-03 08:00	2026-07-03 17:00	2026-07-03 08:00	2026-07-03 17:00	Y
+%R	1024	100	205	10	Q140	Ready for start-up	TT_FinMile	TK_NotStart	0	0	0	0			2026-07-03 17:00	2026-07-03 17:00	2026-07-03 17:00	2026-07-03 17:00	2026-07-03 17:00	2026-07-03 17:00	Y
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt
+%R	5001	1002	1001	100	100	PR_FS	0
+%R	5002	1003	1002	100	100	PR_FS	0
+%R	5003	1004	1002	100	100	PR_FS	0
+%R	5004	1005	1003	100	100	PR_FS	0
+%R	5005	1006	1003	100	100	PR_FS	0
+%R	5006	1007	1006	100	100	PR_FS	0
+%R	5007	1008	1006	100	100	PR_FS	0
+%R	5008	1009	1007	100	100	PR_FS	0
+%R	5009	1009	1008	100	100	PR_FS	0
+%R	5010	1010	1009	100	100	PR_FS	0
+%R	5011	1011	1005	100	100	PR_FS	0
+%R	5012	1012	1004	100	100	PR_FS	0
+%R	5013	1012	1011	100	100	PR_FS	0
+%R	5014	1013	1012	100	100	PR_FS	0
+%R	5015	1014	1013	100	100	PR_FF	0
+%R	5016	1015	1014	100	100	PR_FS	0
+%R	5017	1015	1010	100	100	PR_FS	0
+%R	5018	1016	1015	100	100	PR_FS	0
+%R	5019	1017	1016	100	100	PR_SS	0
+%R	5020	1018	1016	100	100	PR_FS	0
+%R	5021	1019	1017	100	100	PR_FF	0
+%R	5022	1019	1018	100	100	PR_FF	0
+%R	5023	1020	1019	100	100	PR_FS	0
+%R	5024	1021	1020	100	100	PR_FS	0
+%R	5025	1022	1021	100	100	PR_FS	0
+%R	5026	1023	1022	100	100	PR_FS	0
+%R	5027	1024	1023	100	100	PR_FF	0
+%E
+</script>
 <script data-xer-app>
 /* XER File Viewer. Runs locally without external scripts. */
 (function () {
@@ -439,9 +594,23 @@ function wbsPaletteIndex(node) {
   return clamp(d, 1, WBS_MAX_LEVEL);
 }
 
+function mixHex(hex, withHex, t) {
+  var out = '#';
+  for (var i = 1; i < 7; i += 2) {
+    var a = parseInt(hex.substr(i, 2), 16), b = parseInt(withHex.substr(i, 2), 16);
+    out += ('0' + Math.round(a + (b - a) * t).toString(16)).slice(-2);
+  }
+  return out;
+}
+var wbsStyle = 'soft';                 /* 'soft' tints the P6 level colour; 'classic' uses it as-is. */
 function wbsColors(node) {
   var bg = WBS_PALETTE[wbsPaletteIndex(node)] || '#FFFFFF';
-  return { bg: bg, fg: fgOn(bg) };
+  if (wbsStyle === 'soft') {
+    /* Dark/saturated levels become a light tint with dark text so rows stay readable. */
+    bg = mixHex(bg, '#FFFFFF', wbsPaletteIndex(node) === 0 ? 0.82 : 0.68);
+    return { bg: bg, fg: '#14263a', accent: WBS_PALETTE[wbsPaletteIndex(node)] };
+  }
+  return { bg: bg, fg: fgOn(bg), accent: bg };
 }
 
 function $(id) { return document.getElementById(id); }
@@ -919,7 +1088,7 @@ var State = {
   wbsOverrides: dict(),                 /* Expansion overrides for filtered or tracked views. */
   sortKey: 'start',
   sortDir: 1,                       /* 1: ascending, -1: descending, 0: source order. */
-  filters: { search: '', name: '', floatOp: '', floatVal: null },
+  filters: { search: '', name: '', floatOp: '', floatVal: null, status: '', critOnly: false },
   selectedId: null,
   detailsEnabled: true,
   detailsOpen: false,
@@ -930,6 +1099,7 @@ var State = {
   baseYear: 2027,
   baseMonth: 6,                     /* Zero-based month. */
   splitW: 640,
+  splitUser: false,                 /* True once the divider is dragged or restored from saved state. */
   fileName: '',
   focusedRowKey: null,
   timelineFrom: '', timelineTo: '', timelineMaxMonths: 2400
@@ -942,7 +1112,7 @@ function filterQuery(f) {
 
 function filtersActive() {
   var f = State.filters;
-  return !!(filterQuery(f) || (f.floatOp && isNum(f.floatVal)));
+  return !!(filterQuery(f) || (f.floatOp && isNum(f.floatVal)) || f.status || f.critOnly);
 }
 
 /* Filtering, sorting and WBS row order. */
@@ -973,6 +1143,8 @@ var ViewModel = {
       if (f.floatOp === '>' && !(v > t + eps)) return false;
       if (f.floatOp === '=' && !(Math.abs(v - t) < 1e-6)) return false;
     }
+    if (f.status && a.status !== f.status) return false;
+    if (f.critOnly && a.isCritical !== true) return false;
     return true;
   },
 
@@ -1360,6 +1532,8 @@ var Renderer = {
   fitPanes: function () {
     var limits = Renderer.paneLimits();
     var wanted = State.splitW;
+    /* Until the user sets the divider, size the table to its columns so Start, Finish and Float are visible. */
+    if (!State.splitUser) wanted = Math.min(Renderer.tableWidth() + 18, limits.available * 0.66);
     if (wanted > limits.max) wanted = limits.available * .50;
     dom.tablePane.style.width = clamp(wanted, limits.min, limits.max) + 'px';
     dom.splitter.setAttribute('aria-valuemin', Math.round(limits.min)); dom.splitter.setAttribute('aria-valuemax', Math.round(limits.max)); dom.splitter.setAttribute('aria-valuenow', Math.round(clamp(wanted, limits.min, limits.max)));
@@ -1478,7 +1652,7 @@ var Renderer = {
     dom.splitter.setAttribute('aria-label', 'Resize schedule and timeline panes'); dom.splitter.setAttribute('aria-controls', 'tablePane ganttPane');
     var applyWidth = function (width) {
       var limits = Renderer.paneLimits();
-      State.splitW = clamp(Math.round(width), limits.min, limits.max);
+      State.splitW = clamp(Math.round(width), limits.min, limits.max); State.splitUser = true;
       dom.tablePane.style.width = State.splitW + 'px';
       dom.splitter.setAttribute('aria-valuemin', Math.round(limits.min)); dom.splitter.setAttribute('aria-valuemax', Math.round(limits.max)); dom.splitter.setAttribute('aria-valuenow', State.splitW);
       Renderer.syncHeaders(); Renderer.scheduleRows();
@@ -1730,6 +1904,7 @@ var Renderer = {
       var col = wbsColors(r.wbs);
       row.style.backgroundColor = col.bg;
       row.style.color = col.fg;
+      if (wbsStyle === 'soft') row.style.boxShadow = 'inset 4px 0 0 ' + col.accent;
 
       var band = el('div', 'wbsband');
       band.style.paddingLeft = (6 + Math.min(r.level, 12) * 15) + 'px';
@@ -2724,7 +2899,7 @@ var Exporter = {
         collapsed: Exporter.copyMap(State.collapsed, subset ? wids : null),
         wbsOverrides: Exporter.copyMap(State.wbsOverrides, subset ? wids : null),
         sortKey: State.sortKey, sortDir: State.sortDir,
-        filters: subset ? { search: '', name: '', floatOp: '', floatVal: null } : Object.assign({}, State.filters),
+        filters: subset ? { search: '', name: '', floatOp: '', floatVal: null, status: '', critOnly: false } : Object.assign({}, State.filters),
         selectedId: selected, detailsEnabled: State.detailsEnabled, detailsOpen: !!selected && State.detailsOpen,
         track: !subset && State.track ? { dir: State.track.dir, anchorId: State.track.anchorId, steps: State.track.steps.slice() } : null,
         pinned: subset ? dict() : Exporter.copyMap(State.pinned),
@@ -2732,7 +2907,7 @@ var Exporter = {
         originProjectKey: subset ? '' : State.originProjectKey,
         timelineFrom: subset ? '' : State.timelineFrom, timelineTo: subset ? '' : State.timelineTo,
         conversion: Object.assign({}, m.conversion),
-        splitW: State.splitW, colW: State.colW.slice(),
+        splitW: State.splitUser ? State.splitW : undefined, colW: State.colW.slice(),
         scrollTop: dom.tableBody ? dom.tableBody.scrollTop : 0,
         tableScrollLeft: dom.tableBody ? dom.tableBody.scrollLeft : 0,
         ganttScrollLeft: dom.ganttBody ? dom.ganttBody.scrollLeft : 0,
@@ -2885,6 +3060,7 @@ var Exporter = {
          snapshot. */
       var transient = clone.querySelectorAll('body > .pop, body > [role="dialog"], #viewerModal, #basePop, #dropHint, a[download]');
       for (var i = 0; i < transient.length; i++) if (transient[i].parentNode) transient[i].parentNode.removeChild(transient[i]);
+      var smp = clone.querySelector('#sampleXer'); if (smp && smp.parentNode) smp.parentNode.removeChild(smp);
       var ds = clone.querySelector('#xerData');
       if (!ds) throw new Error('Snapshot payload container is missing.');
       ds.textContent = Exporter.safeJson(snap);
@@ -3150,6 +3326,7 @@ var App = {
     var hpd=field('Global / fallback hours per day','number',cv.globalHpd||8);hpd.min='0.01';hpd.max='24';hpd.step='any';
     var lag=field('Relationship lag display','select');[['hours','Hours (no inferred day conversion)'],['predecessor','Days using predecessor calendar'],['global','Days using global hours per day']].forEach(function(v){var o=el('option');o.value=v[0];txt(o,v[1]);lag.appendChild(o);});lag.value=cv.lagMode||'hours';
     var from=field('Visible timeline from (optional)','date',State.timelineFrom),to=field('Visible timeline to (optional)','date',State.timelineTo);
+    var wstyle=field('WBS row colours (on screen)','select');[['soft','Soft tint (easier to read)'],['classic','P6 classic palette']].forEach(function(v){var o=el('option');o.value=v[0];txt(o,v[1]);wstyle.appendChild(o);});wstyle.value=wbsStyle;
     var rangeNote=el('p');txt(rangeNote,'Leave both dates blank for the automatic range. Very long schedules use a bounded view; all source dates and exported data remain intact. Narrow the range here to inspect another period.');body.appendChild(rangeNote);
     var legend=el('p');txt(legend,'Colors: red = imported P6 critical rule; orange = noncritical float below 14 displayed days; neutral = criticality unavailable. WBS dates and calendar spans always cover the full included subtree.');body.appendChild(legend);
     var apply=el('button','tbtn');txt(apply,'Apply settings');body.appendChild(apply);
@@ -3157,7 +3334,7 @@ var App = {
       var v=num(hpd.value);if(!isNum(v)||v<=0||v>24){hpd.setCustomValidity('Enter hours per day greater than 0 and no more than 24.');hpd.reportValidity();return;}hpd.setCustomValidity('');
       var f=from.value?parseXerDate(from.value):null,t=to.value?parseXerDate(to.value):null;
       if((from.value&&!f)||(to.value&&!t)||(f&&t&&f>t)){to.setCustomValidity('Enter a valid range with From no later than To.');to.reportValidity();return;}to.setCustomValidity('');
-      State.timelineFrom=from.value;State.timelineTo=to.value;
+      State.timelineFrom=from.value;State.timelineTo=to.value;wbsStyle=wstyle.value;App.savePrefs();
       Normalizer.recalculate(State.model,{mode:mode.value,globalHpd:v,lagMode:lag.value});
       Timeline.compute(State.model);Renderer.buildTimeline();App.refresh();App.syncToolbarState();
       if(State.selectedId&&State.detailsOpen)Details.render(State.selectedId);
@@ -3308,11 +3485,11 @@ var App = {
     State.timelineFrom = st.timelineFrom || ''; State.timelineTo = st.timelineTo || '';
     State.originProjectKey = st.originProjectKey || App.originKey(model);
     if (Array.isArray(st.colW) && st.colW.length === State.colW.length && st.colW.every(isNum)) State.colW = st.colW.map(function (w) { return clamp(Math.round(w), 40, 900); });
-    if (isNum(st.splitW)) State.splitW = clamp(st.splitW, 120, 2000);
+    if (isNum(st.splitW)) { State.splitW = clamp(st.splitW, 120, 2000); State.splitUser = true; }
     if (isNum(st.zoomIdx)) State.zoomIdx = clamp(Math.round(st.zoomIdx), 0, ZOOMS.length - 1);
     if (isNum(st.baseYear)) State.baseYear = clamp(Math.round(st.baseYear), 1, 9999);
     if (isNum(st.baseMonth)) State.baseMonth = clamp(Math.round(st.baseMonth), 0, 11);
-    if (st.filters) State.filters = { search: '', name: filterQuery(st.filters), floatOp: st.filters.floatOp || '', floatVal: isNum(st.filters.floatVal) ? st.filters.floatVal : null };
+    if (st.filters) State.filters = { search: '', name: filterQuery(st.filters), floatOp: st.filters.floatOp || '', floatVal: isNum(st.filters.floatVal) ? st.filters.floatVal : null, status: /^TK_(NotStart|Active|Complete)$/.test(st.filters.status) ? st.filters.status : '', critOnly: st.filters.critOnly === true };
     if (st.collapsed) State.collapsed = st.collapsed;
     if (typeof st.sortKey === 'string') State.sortKey = st.sortKey;
     if (isNum(st.sortDir)) State.sortDir = st.sortDir;
@@ -3380,7 +3557,7 @@ var App = {
       State.selectedId = null;
       State.track = null;
       State.pinned = dict();
-      State.filters = { search: '', name: '', floatOp: '', floatVal: null };
+      State.filters = { search: '', name: '', floatOp: '', floatVal: null, status: '', critOnly: false };
       State.sortKey = 'start';                 /* Start date, ascending. */
       State.sortDir = 1;
       App.applyFiltersToInputs();
@@ -3491,14 +3668,17 @@ var App = {
   },
 
   readFilters: function () {
-    var oldQuery = filterQuery(State.filters), oldOp = State.filters.floatOp, oldVal = State.filters.floatVal;
+    var oldQuery = filterQuery(State.filters), oldOp = State.filters.floatOp, oldVal = State.filters.floatVal, oldSt = State.filters.status, oldCrit = State.filters.critOnly;
     State.filters.search = '';
     State.filters.name = $('fName').value.trim();
     State.filters.floatOp = $('fFloatOp').value;
     var v = $('fFloatVal').value;
     State.filters.floatVal = (v === '' ? null : num(v));
+    State.filters.status = $('fStatus').value;
+    State.filters.critOnly = $('btnCritical').getAttribute('aria-pressed') === 'true';
     if (!State.track && (oldQuery !== filterQuery(State.filters) ||
-        oldOp !== State.filters.floatOp || oldVal !== State.filters.floatVal)) State.wbsOverrides = dict();
+        oldOp !== State.filters.floatOp || oldVal !== State.filters.floatVal ||
+        oldSt !== State.filters.status || oldCrit !== State.filters.critOnly)) State.wbsOverrides = dict();
     App.refresh();
   },
 
@@ -3508,10 +3688,13 @@ var App = {
     $('fName').value = State.filters.name;
     $('fFloatOp').value = State.filters.floatOp || '';
     $('fFloatVal').value = isNum(State.filters.floatVal) ? State.filters.floatVal : '';
+    $('fStatus').value = State.filters.status || '';
+    $('btnCritical').setAttribute('aria-pressed', String(!!State.filters.critOnly));
+    $('btnCritical').classList.toggle('on', !!State.filters.critOnly);
   },
 
   resetFilters: function () {
-    State.filters = { search: '', name: '', floatOp: '', floatVal: null };
+    State.filters = { search: '', name: '', floatOp: '', floatVal: null, status: '', critOnly: false };
     if (!State.track) State.wbsOverrides = dict();
     App.applyFiltersToInputs();
     App.refresh();
@@ -3603,6 +3786,14 @@ var App = {
       (State.track ? ' (tracking unchanged)' : '') + '.');
   },
 
+  goToDataDate: function () {
+    var m = State.model; if (!m) return;
+    var p = m.projects.find(function (x) { return !!x.dataDate; });
+    if (!p) { App.status('No project data date was supplied in this file.'); return; }
+    Renderer.scrollToDate(p.dataDate);
+    App.status('Showing data date ' + fmtDate(p.dataDate) + '.');
+  },
+
   hasPinned: function () {
     for (var k in State.pinned) if (own(State.pinned, k)) return true;
     return false;
@@ -3620,6 +3811,7 @@ var App = {
     txt($('zoomLabel'), zoomPercent + '%');
     $('zoomRange').setAttribute('aria-valuetext', zoomPercent + '%');
     $('btnExportLayout').disabled = !State.model;
+    $('btnDataDate').disabled = !State.model;
     $('btnExportHtml').disabled = !State.model;
     $('btnExportHtmlFiltered').disabled = !State.model;
     $('btnExportCsv').disabled = !State.model;
@@ -3691,9 +3883,9 @@ var App = {
   savePrefs: function () {
     try {
       localStorage.setItem(LS_KEY, JSON.stringify({
-        splitW: State.splitW, colW: State.colW, zoomIdx: State.zoomIdx,
+        splitW: State.splitUser ? State.splitW : undefined, colW: State.colW, zoomIdx: State.zoomIdx,
         origins: App.origins, encoding: App.encoding,
-        detailsEnabled: State.detailsEnabled,
+        detailsEnabled: State.detailsEnabled, wbsStyle: wbsStyle,
         sortKey: State.sortKey, sortDir: State.sortDir
       }));
     } catch (e) { /* Preferences are optional when local storage is blocked. */ }
@@ -3704,12 +3896,13 @@ var App = {
       var raw = localStorage.getItem(LS_KEY);
       if (!raw) return;
       var p = JSON.parse(raw);
-      if (isNum(p.splitW)) State.splitW = clamp(p.splitW, 180, 2000);
+      if (isNum(p.splitW)) { State.splitW = clamp(p.splitW, 180, 2000); State.splitUser = true; }
       if (Array.isArray(p.colW) && p.colW.length === State.colW.length && p.colW.every(isNum)) State.colW = p.colW.map(function (w) { return clamp(Math.round(w), 40, 900); });
       if (isNum(p.zoomIdx)) State.zoomIdx = clamp(Math.round(p.zoomIdx), 0, ZOOMS.length - 1);
       if (p.origins && typeof p.origins === 'object') { App.origins = dict(); Object.keys(p.origins).forEach(function(k){ var o=p.origins[k]; if(o && Number.isInteger(o.year) && o.year>=1 && o.year<=9999 && Number.isInteger(o.month) && o.month>=0 && o.month<=11) App.origins[k]={year:o.year,month:o.month}; }); }
       if (typeof p.encoding === 'string' && /^(auto|utf-8|utf-16le|utf-16be|windows-1252|shift_jis|gb18030|euc-kr|windows-1251|windows-1256)$/.test(p.encoding)) App.encoding=p.encoding;
       if (typeof p.detailsEnabled === 'boolean') State.detailsEnabled = p.detailsEnabled;
+      if (p.wbsStyle === 'soft' || p.wbsStyle === 'classic') wbsStyle = p.wbsStyle;
       if (typeof p.sortKey === 'string') State.sortKey = p.sortKey;
       if (isNum(p.sortDir)) State.sortDir = p.sortDir;
       Timeline.px = ZOOMS[State.zoomIdx];
@@ -3815,9 +4008,21 @@ var App = {
       deb = setTimeout(function () { deb = null; App.readFilters(); }, 140);
     };
     $('fName').addEventListener('input', onFilter);
+    $('fName').placeholder = 'Search activity or WBS…  ( / )';
     $('fFloatOp').addEventListener('change', function () { App.readFilters(); });
     $('fFloatVal').addEventListener('input', onFilter);
     $('btnReset').addEventListener('click', App.resetFilters);
+    $('fStatus').addEventListener('change', function () { App.readFilters(); });
+    $('btnCritical').addEventListener('click', function () {
+      var on = this.getAttribute('aria-pressed') !== 'true';
+      this.setAttribute('aria-pressed', String(on)); this.classList.toggle('on', on);
+      App.readFilters();
+    });
+    $('btnDataDate').addEventListener('click', App.goToDataDate);
+    $('btnSample').addEventListener('click', function () {
+      var n = $('sampleXer'); if (!n) return;
+      App.importFile(new File([n.textContent], 'sample.xer', { type: 'text/plain' }));
+    });
 
     $('btnExpand').addEventListener('click', function () { ViewModel.expandAll(); App.refresh(); });
     $('btnCollapse').addEventListener('click', function () { ViewModel.collapseAll(); App.refresh(); });
@@ -3863,6 +4068,13 @@ var App = {
     });
 
     document.addEventListener('keydown', function (e) {
+      var t = e.target, typing = t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+      var panelOpen = !!document.querySelector('.modal-shade');
+      if (!panelOpen && ((e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) || ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'f'))) {
+        var fn = $('fName');
+        if (fn.offsetParent !== null) { e.preventDefault(); fn.focus(); fn.select(); }
+      }
+      if (e.key === 'Escape' && t === $('fName') && $('fName').value) { $('fName').value = ''; App.readFilters(); }
       if (e.key === 'Escape') {
         if (!$('exportLayoutMenu').classList.contains('hidden')) {
           App.closeExportMenu(); $('btnExportLayout').focus();
