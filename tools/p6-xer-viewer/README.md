@@ -2,7 +2,7 @@
 
 Explore a Primavera P6 XER schedule in your browser: WBS, activity table, relationships, and Gantt chart in one view.
 
-![M100 selected, with Gantt relationships and the activity details pane](media/preview.png)
+![M1100 selected, with Gantt relationships and the activity details pane](media/preview.png)
 
 *Select an activity to inspect its dates, duration, float, predecessors, and successors alongside the Gantt chart.*
 
@@ -12,7 +12,14 @@ Explore a Primavera P6 XER schedule in your browser: WBS, activity table, relati
 2. Open the downloaded HTML in a desktop browser.
 3. Click **Import XER** and select your `.xer` file, or drag it into the viewer.
 
-No file handy? Click **Load sample schedule** on the start screen, or try [sample.xer](sample.xer). The sample contains 24 fictional activities across engineering, procurement, construction, and commissioning. Its dates and float are illustrative; it is a viewer demonstration, not a validated P6 import template.
+No file handy? Click **Load sample schedule** on the start screen, or open a file from [samples/](samples/):
+
+| Sample | Contents |
+|---|---|
+| [KRN-OFB_Project_Schedule.xer](samples/KRN-OFB_Project_Schedule.xer) | Fictional regional headquarters tower (Kirana Tower): 51 activities, 77 relationships, 7-day calendar. A native P6 export in Windows-1252 encoding. |
+| [demo-process-unit.xer](samples/demo-process-unit.xer) | Small fictional process unit: 24 activities across engineering, procurement, construction, and commissioning. |
+
+Sample dates and float are illustrative. They demonstrate the viewer and are not validated P6 import templates.
 
 ## Review and share
 
@@ -31,6 +38,16 @@ No file handy? Click **Load sample schedule** on the start screen, or try [sampl
 | **Excel - Results + link context** | Schedule tables, normalized data, relationships, and export information. No Gantt graphics. |
 
 Exported HTML includes schedule data and can be reopened without the original XER. Review it before sharing. Excel can also include linked activity identifiers outside your results and diagnostics from the full imported schedule.
+
+## Folder contents
+
+```
+p6-xer-viewer/
+├── P6 XER Viewer.html   the viewer: one self-contained file
+├── samples/             example XER files
+├── media/               preview image and cover slide
+└── tests/               optional Playwright regression and load-test scripts
+```
 
 ## Requirements and limits
 
