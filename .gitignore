@@ -1,0 +1,28 @@
+# Video & captions (demo recordings live outside this repo)
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.gif
+*.srt
+*.vtt
+tools/p6-xer-viewer/demo-video/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated exports and test output
+*_gantt.html
+exp.html
+tools/p6-xer-viewer/tests/screenshots/
+tools/p6-xer-viewer/tests/output/
+test-results/
+*.tmp

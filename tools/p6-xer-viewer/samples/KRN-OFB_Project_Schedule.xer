@@ -1,0 +1,187 @@
+ERMHDR	8.12	2026-11-30	Project	ADMIN	Indra Pandu	dbxDatabaseNoName	Project Management	USD
+%T	CURRTYPE
+%F	curr_id	decimal_digit_cnt	curr_symbol	decimal_symbol	digit_group_symbol	pos_curr_fmt_type	neg_curr_fmt_type	curr_type	curr_short_name	group_digit_cnt	base_exch_rate
+%R	1	2	$	.	,	#1.1	(#1.1)	US Dollar	USD	3	1
+%R	10	2	$	.	,	#1.1	(#1.1)	Argentine Peso	ARS	3	3.077
+%R	11	2	A$	.	,	#1.1	(#1.1)	Australian Dollar	AUST	3	1.208
+%R	13	2	R$	.	,	#1.1	(#1.1)	Brazilian Real	BRL	3	2.014
+%R	14	2	£	.	,	#1.1	(#1.1)	British Pound	U.K.	3	0.501762
+%R	15	2	CA$	.	,	#1.1	(#1.1)	Canadian Dollar	CAD	3	1.10573
+%R	16	2	Y	.	,	#1.1	(#1.1)	Chinese Yuan	CNY	3	7.694
+%R	17	2	€	.	,	#1.1	(#1.1)	EURO	EUR	3	0.739088
+%R	20	2	HK$	.	,	#1.1	(#1.1)	Hong Kong Dollar	HKD	3	7.81967
+%R	21	2	Rs	.	,	#1.1	(#1.1)	Indian Rupee	INR	3	40.67
+%R	23	2	¥	.	,	#1.1	(#1.1)	Japanese Yen	JPY	3	120.167
+%R	24	2	K	.	,	#1.1	(#1.1)	Korean Won	KRW	3	924.743
+%R	25	2	N$	.	,	#1.1	(#1.1)	Mexican Peso	MXN	3	10.7938
+%R	26	2	R	.	,	#1.1	(#1.1)	Russian Rouble	RUB	3	25.8085
+%R	28	2	Sk	.	,	#1.1	(#1.1)	Swedish Krona	SEK	3	6.80579
+%R	29	2	kr	.	,	#1.1	(#1.1)	Swiss Franc	CHF	3	1.21864
+%R	30	2	NIS	.	,	#1.1	(#1.1)	Israel Shekel	ILS	3	3.96384
+%T	FINTMPL
+%F	fintmpl_id	fintmpl_name	default_flag
+%R	1	Calendar	Y
+%T	OBS
+%F	obs_id	parent_obs_id	guid	seq_num	obs_name	obs_descr
+%R	565			0	Enterprise	<HTML><BODY></BODY></HT
+%T	PROJECT
+%F	proj_id	fy_start_month_num	rsrc_self_add_flag	allow_complete_flag	rsrc_multi_assign_flag	checkout_flag	project_flag	step_complete_flag	cost_qty_recalc_flag	batch_sum_flag	name_sep_char	def_complete_pct_type	proj_short_name	acct_id	orig_proj_id	source_proj_id	base_type_id	clndr_id	sum_base_proj_id	task_code_base	task_code_step	priority_num	wbs_max_sum_level	strgy_priority_num	last_checksum	critical_drtn_hr_cnt	def_cost_per_qty	last_recalc_date	plan_start_date	plan_end_date	scd_end_date	add_date	last_tasksum_date	fcst_start_date	def_duration_type	task_code_prefix	guid	def_qty_type	add_by_name	web_local_root_path	proj_url	def_rate_type	add_act_remain_flag	act_this_per_link_flag	def_task_type	act_pct_link_flag	critical_path_type	task_code_prefix_flag	def_rollup_dates_flag	use_project_baseline_flag	rem_target_link_flag	reset_planned_flag	allow_neg_act_flag	sum_assign_level	last_fin_dates_id	fintmpl_id	last_baseline_update_date	cr_external_key	apply_actuals_date	location_id	last_schedule_date	loaded_scope_level	export_flag	new_fin_dates_id	baselines_to_export	baseline_names_to_export	next_data_date	base_proj_id	base_proj_id1	base_proj_id2	close_period_flag	sum_refresh_date	trsrcsum_loaded	sumtask_loaded
+%R	501	1	Y	Y	Y	N	Y	N	N	Y	.	CP_Drtn	KRN-OFB					701		1000	10	10	2	500		0	0.0000	2027-01-04 08:00	2027-01-04 08:00		2029-02-11 17:00	2026-11-30 23:37			DT_FixedDUR2	A	Eqaqd7bdQbm1ft9aXE/uFA	QT_Hour	ADMIN			COST_PER_QTY	N	Y	TT_Task	Y	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc		1					2026-11-30 23:37	7	Y											
+%T	CALENDAR
+%F	clndr_id	default_flag	clndr_name	proj_id	base_clndr_id	last_chng_date	clndr_type	day_hr_cnt	week_hr_cnt	month_hr_cnt	year_hr_cnt	rsrc_private	clndr_data
+%R	701	N	KRN-OFB 7d x 8h	501		2026-11-30 23:37	CA_Project	8	56	240	2920	N	(0||CalendarData()(  (0||DaysOfWeek()(    (0||1()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||2()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||3()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||4()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||5()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||6()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||7()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))))  (0||VIEW(ShowTotal|Y)())  (0||Exceptions()())))
+%T	SCHEDOPTIONS
+%F	schedoptions_id	proj_id	sched_outer_depend_type	sched_open_critical_flag	sched_lag_early_start_flag	sched_retained_logic	sched_setplantoforecast	sched_float_type	sched_calendar_on_relationship_lag	sched_use_expect_end_flag	sched_progress_override	level_float_thrs_cnt	level_outer_assign_flag	level_outer_assign_priority	level_over_alloc_pct	level_within_float_flag	level_keep_sched_date_flag	level_all_rsrc_flag	sched_use_project_end_date_for_float	enable_multiple_longest_path_calc	limit_multiple_longest_path_calc	max_multiple_longest_path	use_total_float_multiple_longest_paths	key_activity_for_multiple_longest_paths	LevelPriorityList
+%R	1	501	SD_Both	N	Y	Y	N	FT_FF	rcal_Predecessor	Y	N	0	N	5	25	N	Y	Y	Y	N	Y	10	Y		priority_type,ASC_BY_FIELD/ASC
+%T	PROJWBS
+%F	wbs_id	proj_id	obs_id	seq_num	est_wt	proj_node_flag	sum_data_flag	status_code	wbs_short_name	wbs_name	phase_id	parent_wbs_id	ev_user_pct	ev_etc_user_value	orig_cost	indep_remain_total_cost	ann_dscnt_rate_pct	dscnt_period_type	indep_remain_work_qty	anticip_start_date	anticip_end_date	ev_compute_type	ev_etc_compute_type	guid	tmpl_guid	plan_open_state
+%R	8000	501	565	1	1	Y	N	WS_Open	KRN-OFB	Kirana Tower - Regional Headquarters (fictional)		3667	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	qp2tuiN9RB6IUHUp5NTs1A		
+%R	8001	501	565	10	1	N	N	WS_Open	MS	Key milestones		8000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	zVggVp5FTUu6lDGuPysdVA		
+%R	8002	501	565	20	1	N	N	WS_Open	EN	Engineering and permits		8000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	RmIOny5wQvi101Sm10wgGQ		
+%R	8003	501	565	30	1	N	N	WS_Open	DES	Design		8002	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	iHDWD29JQrKDEI/WNQEcAA		
+%R	8004	501	565	40	1	N	N	WS_Open	PMT	Permits		8002	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	22d8D5RWQ+yrCSbF6RMkZg		
+%R	8005	501	565	50	1	N	N	WS_Open	PR	Procurement		8000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	PtBzziRhRWCCo/z9JJU6qQ		
+%R	8006	501	565	60	1	N	N	WS_Open	LLE	Long-lead equipment		8005	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	0T4tO5LGSaCxMUWfp5lQbg		
+%R	8007	501	565	70	1	N	N	WS_Open	FAC	Curtain wall		8005	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	UOyEA2JsT+C7OppPFUId7w		
+%R	8008	501	565	80	1	N	N	WS_Open	SUB	Subcontracts and bulk supply		8005	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	vNgez6OvT6mwNoiQ7LuZ+g		
+%R	8009	501	565	90	1	N	N	WS_Open	CN	Construction		8000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	Y9XrTS4OS9K+X/PSPToJVw		
+%R	8010	501	565	100	1	N	N	WS_Open	SIT	Site preparation and mobilisation		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	/DzabDbDT/OHYuDDvw5Dkg		
+%R	8011	501	565	110	1	N	N	WS_Open	FDN	Retaining wall, piling and basement		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	muZ69JhaRVaQNrvdp/hsGQ		
+%R	8012	501	565	120	1	N	N	WS_Open	STR	Superstructure and roof		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	ZEjOkq3sTTGkIHs1LIF+9Q		
+%R	8013	501	565	130	1	N	N	WS_Open	ARC	Facade, masonry and finishes		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	Y+ZedcMQQEyBfLofDUIpCA		
+%R	8014	501	565	140	1	N	N	WS_Open	MEP	MEP and lifts		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	nIzIc/IKT4aGe87lzfI9UA		
+%R	8015	501	565	150	1	N	N	WS_Open	EXT	External works		8009	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	1YVfYvkKSN6o11wAnXm5Xg		
+%R	8016	501	565	160	1	N	N	WS_Open	CM	Owner interfaces, commissioning and handover		8000	6	0.88	0.0000	0.0000						EC_Cmp_pct	EE_Rem_hr	UYv9SiGeSMGv7F5p6iBD8w		
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	phys_complete_pct	rev_fdbk_flag	est_wt	lock_plan_flag	auto_compute_act_flag	complete_pct_type	task_type	duration_type	status_code	task_code	task_name	rsrc_id	total_float_hr_cnt	free_float_hr_cnt	remain_drtn_hr_cnt	act_work_qty	remain_work_qty	target_work_qty	target_drtn_hr_cnt	target_equip_qty	act_equip_qty	remain_equip_qty	cstr_date	act_start_date	act_end_date	late_start_date	late_end_date	expect_end_date	early_start_date	early_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	cstr_type	priority_type	suspend_date	resume_date	float_path	float_path_order	guid	tmpl_guid	cstr_date2	cstr_type2	driving_path_flag	act_this_per_work_qty	act_this_per_equip_qty	external_early_start_date	external_late_end_date	create_date	update_date	create_user	update_user	location_id	crt_path_num
+%R	90001	501	8001	701	0	N	1	N	N	CP_Drtn	TT_Mile	DT_FixedDUR2	TK_NotStart	M1000	Notice to Proceed		0	0	0	0	0	0	0	0	0	0				2027-01-04 08:00			2027-01-04 08:00		2027-01-04 08:00		2027-01-04 08:00		2027-01-04 08:00			PT_Normal					0x6EFkZOSsKncvqWHywwJw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90002	501	8001	701	0	N	1	N	N	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	M1100	Building Permit (PBG) Issued		0	0	0	0	0	0	0	0	0	0					2027-06-07 17:00			2027-06-07 17:00		2027-06-07 17:00		2027-06-07 17:00		2027-06-07 17:00		PT_Normal					OiIqMY+8TWWBaR0mpktxew				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90003	501	8001	701	0	N	1	N	N	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	M1200	Structure Topped Out		680	0	0	0	0	0	0	0	0	0					2028-07-21 17:00			2028-04-27 17:00		2028-04-27 17:00		2028-04-27 17:00		2028-07-21 17:00		PT_Normal					ia6q/OF0QMOdH878ZFll1g				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90004	501	8001	701	0	N	1	N	N	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	M1400	Permanent Power On		160	160	0	0	0	0	0	0	0	0					2028-11-03 17:00			2028-10-14 17:00		2028-10-14 17:00		2028-10-14 17:00		2028-11-03 17:00		PT_Normal					CbBLLPJVR3uV/T3UT4qMRA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90005	501	8001	701	0	N	1	N	N	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	M1500	Mechanical Completion		0	0	0	0	0	0	0	0	0	0					2028-12-23 17:00			2028-12-23 17:00		2028-12-23 17:00		2028-12-23 17:00		2028-12-23 17:00		PT_Normal					0W8ixvV4S1ygemwy+kFLPA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90006	501	8001	701	0	N	1	N	N	CP_Drtn	TT_FinMile	DT_FixedDUR2	TK_NotStart	M1900	Building Handover		0	0	0	0	0	0	0	0	0	0					2029-02-11 17:00			2029-02-11 17:00		2029-02-11 17:00		2029-02-11 17:00		2029-02-11 17:00		PT_Normal					R0PG1703RYarP8VgejwNmg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90007	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1010	Topographic Survey and Soil Investigation		240	0	240	0	0	0	240	0	0	0				2027-02-03 08:00	2027-03-04 17:00		2027-01-04 08:00	2027-02-02 17:00	2027-01-04 08:00	2027-02-02 17:00	2027-01-04 08:00	2027-02-02 17:00	2027-02-03 08:00	2027-03-04 17:00		PT_Normal					CmTy8nyuRYe7WtisAFWyBg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90008	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1020	Architectural Design (DED)		0	0	480	0	0	0	480	0	0	0				2027-01-04 08:00	2027-03-04 17:00		2027-01-04 08:00	2027-03-04 17:00	2027-01-04 08:00	2027-03-04 17:00	2027-01-04 08:00	2027-03-04 17:00	2027-01-04 08:00	2027-03-04 17:00		PT_Normal					PvfSJh5SQzKLtzsCEcVDMg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90009	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1030	Structural, Foundation and Retaining Wall Design		0	0	400	0	0	0	400	0	0	0				2027-03-05 08:00	2027-04-23 17:00		2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00		PT_Normal					yFyvPQk7RyuOnT+Sr1DMzQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90010	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1040	MEP Design		200	0	600	0	0	0	600	0	0	0				2027-03-30 08:00	2027-06-12 17:00		2027-03-05 08:00	2027-05-18 17:00	2027-03-05 08:00	2027-05-18 17:00	2027-03-05 08:00	2027-05-18 17:00	2027-03-30 08:00	2027-06-12 17:00		PT_Normal					mZ04wrbjT56v+EXWgvx/pg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90011	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1050	Specifications - Lifts, Chillers, MV Switchgear, Curtain Wall		1320	0	200	0	0	0	200	0	0	0				2027-08-17 08:00	2027-09-10 17:00		2027-03-05 08:00	2027-03-29 17:00	2027-03-05 08:00	2027-03-29 17:00	2027-03-05 08:00	2027-03-29 17:00	2027-08-17 08:00	2027-09-10 17:00		PT_Normal					VDtKSNgEQ+e98UaR0meiJA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90012	501	8003	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1060	IFC Drawing Issue		200	0	200	0	0	0	200	0	0	0				2027-06-13 08:00	2027-07-07 17:00		2027-05-19 08:00	2027-06-12 17:00	2027-05-19 08:00	2027-06-12 17:00	2027-05-19 08:00	2027-06-12 17:00	2027-06-13 08:00	2027-07-07 17:00		PT_Normal					cLu6GeNGSlus2p5+IUmEIQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90013	501	8004	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1210	Environmental and Traffic Impact Approvals		0	0	400	0	0	0	400	0	0	0				2027-03-05 08:00	2027-04-23 17:00		2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00	2027-03-05 08:00	2027-04-23 17:00		PT_Normal					WY877hvuQxiJeCySfevFVw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90014	501	8004	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	E1220	Building Permit (PBG) Approval incl. High-Rise Expert Review		0	0	360	0	0	0	360	0	0	0				2027-04-24 08:00	2027-06-07 17:00		2027-04-24 08:00	2027-06-07 17:00	2027-04-24 08:00	2027-06-07 17:00	2027-04-24 08:00	2027-06-07 17:00	2027-04-24 08:00	2027-06-07 17:00		PT_Normal					csXxyWcpRayEFyOzURnnaA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90015	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2010	RFQ and PO - Lifts and Escalators		1640	0	320	0	0	0	320	0	0	0				2027-10-21 08:00	2027-11-29 17:00		2027-03-30 08:00	2027-05-08 17:00	2027-03-30 08:00	2027-05-08 17:00	2027-03-30 08:00	2027-05-08 17:00	2027-10-21 08:00	2027-11-29 17:00		PT_Normal					SU67Vx3JQga7DcwxZ0pEaA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90016	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2020	Manufacture and Delivery - Lifts (imported)		1640	920	1920	0	0	0	1920	0	0	0				2027-11-30 08:00	2028-07-26 17:00		2027-05-09 08:00	2028-01-03 17:00	2027-05-09 08:00	2028-01-03 17:00	2027-05-09 08:00	2028-01-03 17:00	2027-11-30 08:00	2028-07-26 17:00		PT_Normal					m8SnKdnjS3qQorTZvCvzmQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90017	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2030	RFQ and PO - Chillers and Cooling Towers		2600	0	280	0	0	0	280	0	0	0				2028-02-18 08:00	2028-03-23 17:00		2027-03-30 08:00	2027-05-03 17:00	2027-03-30 08:00	2027-05-03 17:00	2027-03-30 08:00	2027-05-03 17:00	2028-02-18 08:00	2028-03-23 17:00		PT_Normal					iAaJhfOeSae55eVd0ECvfg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90018	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2040	Manufacture and Delivery - Chillers (imported)		2600	1840	1200	0	0	0	1200	0	0	0				2028-03-24 08:00	2028-08-20 17:00		2027-05-04 08:00	2027-09-30 17:00	2027-05-04 08:00	2027-09-30 17:00	2027-05-04 08:00	2027-09-30 17:00	2028-03-24 08:00	2028-08-20 17:00		PT_Normal					Y+lAAT4oQtS2dSMw08W3FA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90019	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2050	RFQ and PO - Gensets and MV Switchgear		1760	0	280	0	0	0	280	0	0	0				2027-11-05 08:00	2027-12-09 17:00		2027-03-30 08:00	2027-05-03 17:00	2027-03-30 08:00	2027-05-03 17:00	2027-03-30 08:00	2027-05-03 17:00	2027-11-05 08:00	2027-12-09 17:00		PT_Normal					n7NxWEloSPymYWudcaygDA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90020	501	8006	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2060	Manufacture and Delivery - Gensets and MV Switchgear		1760	1600	1440	0	0	0	1440	0	0	0				2027-12-10 08:00	2028-06-06 17:00		2027-05-04 08:00	2027-10-30 17:00	2027-05-04 08:00	2027-10-30 17:00	2027-05-04 08:00	2027-10-30 17:00	2027-12-10 08:00	2028-06-06 17:00		PT_Normal					L/aH+tCMSRaz6Dd2fV7+2Q				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90021	501	8007	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2070	RFQ and PO - Curtain Wall		1320	280	320	0	0	0	320	0	0	0				2027-09-11 08:00	2027-10-20 17:00		2027-03-30 08:00	2027-05-08 17:00	2027-03-30 08:00	2027-05-08 17:00	2027-03-30 08:00	2027-05-08 17:00	2027-09-11 08:00	2027-10-20 17:00		PT_Normal					GJ2H4k/nSGieGB1cA9EMoA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90022	501	8007	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2080	Shop Drawings, Mock-Up and Fabrication - Curtain Wall		1040	1040	960	0	0	0	960	0	0	0				2027-10-21 08:00	2028-02-17 17:00		2027-06-13 08:00	2027-10-10 17:00	2027-06-13 08:00	2027-10-10 17:00	2027-06-13 08:00	2027-10-10 17:00	2027-10-21 08:00	2028-02-17 17:00		PT_Normal					2rAgCPQcTtqNJOcikRfByQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90023	501	8008	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2110	Piling and Retaining Wall Subcontract Award		680	680	320	0	0	0	320	0	0	0				2027-04-29 08:00	2027-06-07 17:00		2027-02-03 08:00	2027-03-14 17:00	2027-02-03 08:00	2027-03-14 17:00	2027-02-03 08:00	2027-03-14 17:00	2027-04-29 08:00	2027-06-07 17:00		PT_Normal					oFdmqCZgSNi3gBPCEThHOA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90024	501	8008	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	P2120	Rebar, Ready-Mix and Tower Crane Contracts		200	200	320	0	0	0	320	0	0	0				2027-07-08 08:00	2027-08-16 17:00		2027-06-13 08:00	2027-07-22 17:00	2027-06-13 08:00	2027-07-22 17:00	2027-06-13 08:00	2027-07-22 17:00	2027-07-08 08:00	2027-08-16 17:00		PT_Normal					aB7VYW9oSpqEES0fgqgf0g				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90025	501	8010	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3010	Mobilisation, Site Office and Hoarding		800	0	240	0	0	0	240	0	0	0				2027-04-14 08:00	2027-05-13 17:00		2027-01-04 08:00	2027-02-02 17:00	2027-01-04 08:00	2027-02-02 17:00	2027-01-04 08:00	2027-02-02 17:00	2027-04-14 08:00	2027-05-13 17:00		PT_Normal					U7KQF18dR3ehJPg6ILRwyg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90026	501	8010	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3020	Site Clearing and Utility Diversion		800	800	200	0	0	0	200	0	0	0				2027-05-14 08:00	2027-06-07 17:00		2027-02-03 08:00	2027-02-27 17:00	2027-02-03 08:00	2027-02-27 17:00	2027-02-03 08:00	2027-02-27 17:00	2027-05-14 08:00	2027-06-07 17:00		PT_Normal					q2pTKgeZQMCHec7uSqZ10w				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90027	501	8011	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3110	Secant Pile Retaining Wall		160	160	400	0	0	0	400	0	0	0				2027-06-28 08:00	2027-08-16 17:00		2027-06-08 08:00	2027-07-27 17:00	2027-06-08 08:00	2027-07-27 17:00	2027-06-08 08:00	2027-07-27 17:00	2027-06-28 08:00	2027-08-16 17:00		PT_Normal					r/uqAuEORiCE2rfr6YDL6A				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90028	501	8011	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3120	Bored Piling - 240 Piles		0	0	560	0	0	0	560	0	0	0				2027-06-08 08:00	2027-08-16 17:00		2027-06-08 08:00	2027-08-16 17:00	2027-06-08 08:00	2027-08-16 17:00	2027-06-08 08:00	2027-08-16 17:00	2027-06-08 08:00	2027-08-16 17:00		PT_Normal					xa+L6wseTaOKlVrMAlVtHA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90029	501	8011	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3130	Excavation and Dewatering to Basement		0	0	320	0	0	0	320	0	0	0				2027-08-17 08:00	2027-09-25 17:00		2027-08-17 08:00	2027-09-25 17:00	2027-08-17 08:00	2027-09-25 17:00	2027-08-17 08:00	2027-09-25 17:00	2027-08-17 08:00	2027-09-25 17:00		PT_Normal					ytLRs6IHRIaq+wYiQLePJA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90030	501	8011	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3140	Raft Foundation and Basement Structure		0	0	400	0	0	0	400	0	0	0				2027-09-26 08:00	2027-11-14 17:00		2027-09-26 08:00	2027-11-14 17:00	2027-09-26 08:00	2027-11-14 17:00	2027-09-26 08:00	2027-11-14 17:00	2027-09-26 08:00	2027-11-14 17:00		PT_Normal					y9sGtaoTRLGSVnlmrXbNaQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90031	501	8012	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3210	Podium Structure - Levels 1-3		0	0	360	0	0	0	360	0	0	0				2027-11-15 08:00	2027-12-29 17:00		2027-11-15 08:00	2027-12-29 17:00	2027-11-15 08:00	2027-12-29 17:00	2027-11-15 08:00	2027-12-29 17:00	2027-11-15 08:00	2027-12-29 17:00		PT_Normal					jByfTvShRKKkJnyJD/cMEA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90032	501	8012	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3220	Tower Structure - Levels 4-7		0	0	400	0	0	0	400	0	0	0				2027-12-30 08:00	2028-02-17 17:00		2027-12-30 08:00	2028-02-17 17:00	2027-12-30 08:00	2028-02-17 17:00	2027-12-30 08:00	2028-02-17 17:00	2027-12-30 08:00	2028-02-17 17:00		PT_Normal					Zpq+QopkQVWQgxCFAeBQ3A				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90033	501	8012	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3230	Tower Structure - Levels 8-12 and Roof		240	0	560	0	0	0	560	0	0	0				2028-03-19 08:00	2028-05-27 17:00		2028-02-18 08:00	2028-04-27 17:00	2028-02-18 08:00	2028-04-27 17:00	2028-02-18 08:00	2028-04-27 17:00	2028-03-19 08:00	2028-05-27 17:00		PT_Normal					G3xYXfJsRwe/XCjEkbo8Dw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90034	501	8012	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3310	Roofing and Waterproofing		680	680	200	0	0	0	200	0	0	0				2028-07-22 08:00	2028-08-15 17:00		2028-04-28 08:00	2028-05-22 17:00	2028-04-28 08:00	2028-05-22 17:00	2028-04-28 08:00	2028-05-22 17:00	2028-07-22 08:00	2028-08-15 17:00		PT_Normal					rlbKZTQHRxaFkRKOw6wmlQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90035	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3320	Curtain Wall - Podium and Levels 4-7		0	0	720	0	0	0	720	0	0	0				2028-02-18 08:00	2028-05-17 17:00		2028-02-18 08:00	2028-05-17 17:00	2028-02-18 08:00	2028-05-17 17:00	2028-02-18 08:00	2028-05-17 17:00	2028-02-18 08:00	2028-05-17 17:00		PT_Normal					mZlXwoTCTA+Fs/AsGykVqA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90036	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3325	Curtain Wall - Levels 8-12		80	80	640	0	0	0	640	0	0	0				2028-05-28 08:00	2028-08-15 17:00		2028-05-18 08:00	2028-08-05 17:00	2028-05-18 08:00	2028-08-05 17:00	2028-05-18 08:00	2028-08-05 17:00	2028-05-28 08:00	2028-08-15 17:00		PT_Normal					H+k2M4fGQA2qwpHGOH1AAA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90037	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3330	Masonry and Plastering - Podium and Levels 4-7		160	0	560	0	0	0	560	0	0	0				2028-03-09 08:00	2028-05-17 17:00		2028-02-18 08:00	2028-04-27 17:00	2028-02-18 08:00	2028-04-27 17:00	2028-02-18 08:00	2028-04-27 17:00	2028-03-09 08:00	2028-05-17 17:00		PT_Normal					QJ7AiwgIR9Gc0N5WINVzYA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90038	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3335	Masonry and Plastering - Levels 8-12		400	400	480	0	0	0	480	0	0	0				2028-06-17 08:00	2028-08-15 17:00		2028-04-28 08:00	2028-06-26 17:00	2028-04-28 08:00	2028-06-26 17:00	2028-04-28 08:00	2028-06-26 17:00	2028-06-17 08:00	2028-08-15 17:00		PT_Normal					jN1kduA4SqCRpFa50OaMig				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90039	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3460	Interior Finishes - Podium and Levels 4-7		0	0	720	0	0	0	720	0	0	0				2028-05-18 08:00	2028-08-15 17:00		2028-05-18 08:00	2028-08-15 17:00	2028-05-18 08:00	2028-08-15 17:00	2028-05-18 08:00	2028-08-15 17:00	2028-05-18 08:00	2028-08-15 17:00		PT_Normal					woAbGDeSS7yp35ggKOvoCA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90040	501	8013	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3465	Interior Finishes - Levels 8-12		0	0	640	0	0	0	640	0	0	0				2028-08-16 08:00	2028-11-03 17:00		2028-08-16 08:00	2028-11-03 17:00	2028-08-16 08:00	2028-11-03 17:00	2028-08-16 08:00	2028-11-03 17:00	2028-08-16 08:00	2028-11-03 17:00		PT_Normal					a/2rdim5QQuL6WjmEQ4yZQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90041	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3420	MEP Rough-In - Podium and Levels 4-7		160	0	720	0	0	0	720	0	0	0				2028-03-09 08:00	2028-06-06 17:00		2028-02-18 08:00	2028-05-17 17:00	2028-02-18 08:00	2028-05-17 17:00	2028-02-18 08:00	2028-05-17 17:00	2028-03-09 08:00	2028-06-06 17:00		PT_Normal					6Iioo2nJSIGRiKzOhIBE1w				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90042	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3425	MEP Rough-In - Levels 8-12		160	0	640	0	0	0	640	0	0	0				2028-06-07 08:00	2028-08-25 17:00		2028-05-18 08:00	2028-08-05 17:00	2028-05-18 08:00	2028-08-05 17:00	2028-05-18 08:00	2028-08-05 17:00	2028-06-07 08:00	2028-08-25 17:00		PT_Normal					h6wGE6KzTPGq5Ut9lMtxUQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90043	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3410	Lift and Escalator Installation		720	720	800	0	0	0	800	0	0	0				2028-07-27 08:00	2028-11-03 17:00		2028-04-28 08:00	2028-08-05 17:00	2028-04-28 08:00	2028-08-05 17:00	2028-04-28 08:00	2028-08-05 17:00	2028-07-27 08:00	2028-11-03 17:00		PT_Normal					lVoc0fu9SmCtPbT1+LJNUQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90044	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3430	Chiller Plant and Air-Side Installation		760	760	600	0	0	0	600	0	0	0				2028-08-21 08:00	2028-11-03 17:00		2028-05-18 08:00	2028-07-31 17:00	2028-05-18 08:00	2028-07-31 17:00	2028-05-18 08:00	2028-07-31 17:00	2028-08-21 08:00	2028-11-03 17:00		PT_Normal					wf+1SDmGTvW7uBJ587O7nw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90045	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3440	Gensets and MV Substation Installation		160	0	400	0	0	0	400	0	0	0				2028-06-07 08:00	2028-07-26 17:00		2028-05-18 08:00	2028-07-06 17:00	2028-05-18 08:00	2028-07-06 17:00	2028-05-18 08:00	2028-07-06 17:00	2028-06-07 08:00	2028-07-26 17:00		PT_Normal					3xOUUzaBQJKll3+qYOXfeg				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90046	501	8014	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3450	Fire Protection System		160	160	560	0	0	0	560	0	0	0				2028-08-26 08:00	2028-11-03 17:00		2028-08-06 08:00	2028-10-14 17:00	2028-08-06 08:00	2028-10-14 17:00	2028-08-06 08:00	2028-10-14 17:00	2028-08-26 08:00	2028-11-03 17:00		PT_Normal					mTXjHXFFRNGo3FIWYvpBCw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90047	501	8015	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	C3510	Landscaping, Driveways and External Drainage		1440	1440	480	0	0	0	480	0	0	0				2028-10-25 08:00	2028-12-23 17:00		2028-04-28 08:00	2028-06-26 17:00	2028-04-28 08:00	2028-06-26 17:00	2028-04-28 08:00	2028-06-26 17:00	2028-10-25 08:00	2028-12-23 17:00		PT_Normal					kMEQpbamRUiXHkDYVwFNgA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90048	501	8016	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	K4010	PLN 20 kV Power Connection (by Owner)		160	0	800	0	0	0	800	0	0	0				2028-07-27 08:00	2028-11-03 17:00		2028-07-07 08:00	2028-10-14 17:00	2028-07-07 08:00	2028-10-14 17:00	2028-07-07 08:00	2028-10-14 17:00	2028-07-27 08:00	2028-11-03 17:00		PT_Normal					swDNnSzHR9Om6dimiJtpaA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90049	501	8016	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	K4020	Testing and Commissioning - MEP, Lifts and Fire		0	0	400	0	0	0	400	0	0	0				2028-11-04 08:00	2028-12-23 17:00		2028-11-04 08:00	2028-12-23 17:00	2028-11-04 08:00	2028-12-23 17:00	2028-11-04 08:00	2028-12-23 17:00	2028-11-04 08:00	2028-12-23 17:00		PT_Normal					CdOr+n65SYKAZA+v3+HBkA				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90050	501	8016	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	K4030	SLF Inspection and Certificate		0	0	240	0	0	0	240	0	0	0				2028-12-24 08:00	2029-01-22 17:00		2028-12-24 08:00	2029-01-22 17:00	2028-12-24 08:00	2029-01-22 17:00	2028-12-24 08:00	2029-01-22 17:00	2028-12-24 08:00	2029-01-22 17:00		PT_Normal					8kH9By86SsS1S02dnNjsQQ				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%R	90051	501	8016	701	0	N	1	N	N	CP_Drtn	TT_Task	DT_FixedDUR2	TK_NotStart	K4040	Punch List and Handover		0	0	160	0	0	0	160	0	0	0				2029-01-23 08:00	2029-02-11 17:00		2029-01-23 08:00	2029-02-11 17:00	2029-01-23 08:00	2029-02-11 17:00	2029-01-23 08:00	2029-02-11 17:00	2029-01-23 08:00	2029-02-11 17:00		PT_Normal					LcjlxhJWT1mNzkBF2C7QFw				N	0	0			2026-11-30 23:37	2026-11-30 23:37	ADMIN	ADMIN		
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt	comments	float_path	aref	arls
+%R	70001	90002	90014	501	501	PR_FS	0				
+%R	70002	90003	90033	501	501	PR_FS	0				
+%R	70003	90004	90048	501	501	PR_FS	0				
+%R	70004	90005	90049	501	501	PR_FS	0				
+%R	70005	90005	90047	501	501	PR_FS	0				
+%R	70006	90006	90051	501	501	PR_FS	0				
+%R	70007	90007	90001	501	501	PR_FS	0				
+%R	70008	90008	90001	501	501	PR_FS	0				
+%R	70009	90009	90007	501	501	PR_FS	0				
+%R	70010	90009	90008	501	501	PR_FS	0				
+%R	70011	90010	90008	501	501	PR_FS	0				
+%R	70012	90011	90008	501	501	PR_FS	0				
+%R	70013	90012	90009	501	501	PR_FS	0				
+%R	70014	90012	90010	501	501	PR_FS	0				
+%R	70015	90013	90008	501	501	PR_FS	0				
+%R	70016	90014	90009	501	501	PR_FS	0				
+%R	70017	90014	90013	501	501	PR_FS	0				
+%R	70018	90015	90011	501	501	PR_FS	0				
+%R	70019	90016	90015	501	501	PR_FS	0				
+%R	70020	90017	90011	501	501	PR_FS	0				
+%R	70021	90018	90017	501	501	PR_FS	0				
+%R	70022	90019	90011	501	501	PR_FS	0				
+%R	70023	90020	90019	501	501	PR_FS	0				
+%R	70024	90021	90011	501	501	PR_FS	0				
+%R	70025	90022	90021	501	501	PR_FS	0				
+%R	70026	90022	90012	501	501	PR_FS	0				
+%R	70027	90023	90007	501	501	PR_FS	0				
+%R	70028	90024	90012	501	501	PR_FS	0				
+%R	70029	90025	90001	501	501	PR_FS	0				
+%R	70030	90026	90025	501	501	PR_FS	0				
+%R	70031	90026	90007	501	501	PR_FS	0				
+%R	70032	90027	90026	501	501	PR_FS	0				
+%R	70033	90027	90023	501	501	PR_FS	0				
+%R	70034	90027	90002	501	501	PR_FS	0				
+%R	70035	90028	90026	501	501	PR_FS	0				
+%R	70036	90028	90023	501	501	PR_FS	0				
+%R	70037	90028	90002	501	501	PR_FS	0				
+%R	70038	90029	90027	501	501	PR_FS	0				
+%R	70039	90029	90028	501	501	PR_FS	0				
+%R	70040	90029	90024	501	501	PR_FS	0				
+%R	70041	90030	90029	501	501	PR_FS	0				
+%R	70042	90031	90030	501	501	PR_FS	0				
+%R	70043	90032	90031	501	501	PR_FS	0				
+%R	70044	90033	90032	501	501	PR_FS	0				
+%R	70045	90034	90003	501	501	PR_FS	0				
+%R	70046	90035	90032	501	501	PR_FS	0				
+%R	70047	90035	90022	501	501	PR_FS	0				
+%R	70048	90036	90033	501	501	PR_FS	0				
+%R	70049	90036	90035	501	501	PR_FS	0				
+%R	70050	90037	90032	501	501	PR_FS	0				
+%R	70051	90038	90033	501	501	PR_FS	0				
+%R	70052	90038	90037	501	501	PR_FS	0				
+%R	70053	90039	90035	501	501	PR_FS	0				
+%R	70054	90039	90037	501	501	PR_FS	0				
+%R	70055	90040	90036	501	501	PR_FS	0				
+%R	70056	90040	90038	501	501	PR_FS	0				
+%R	70057	90040	90034	501	501	PR_FS	0				
+%R	70058	90040	90039	501	501	PR_FS	0				
+%R	70059	90041	90032	501	501	PR_FS	0				
+%R	70060	90042	90033	501	501	PR_FS	0				
+%R	70061	90042	90041	501	501	PR_FS	0				
+%R	70062	90043	90016	501	501	PR_FS	0				
+%R	70063	90043	90003	501	501	PR_FS	0				
+%R	70064	90044	90018	501	501	PR_FS	0				
+%R	70065	90044	90041	501	501	PR_FS	0				
+%R	70066	90045	90020	501	501	PR_FS	0				
+%R	70067	90045	90041	501	501	PR_FS	0				
+%R	70068	90046	90042	501	501	PR_FS	0				
+%R	70069	90047	90003	501	501	PR_FS	0				
+%R	70070	90048	90045	501	501	PR_FS	0				
+%R	70071	90049	90043	501	501	PR_FS	0				
+%R	70072	90049	90044	501	501	PR_FS	0				
+%R	70073	90049	90046	501	501	PR_FS	0				
+%R	70074	90049	90040	501	501	PR_FS	0				
+%R	70075	90049	90004	501	501	PR_FS	0				
+%R	70076	90050	90005	501	501	PR_FS	0				
+%R	70077	90051	90050	501	501	PR_FS	0				
+%E
